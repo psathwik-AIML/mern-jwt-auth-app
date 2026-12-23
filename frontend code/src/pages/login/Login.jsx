@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import axios from "axios";
 function Login() {
-  const url = `${import.meta.VITE_API_URL}/api/login`;
+  const url = `${import.meta.env.VITE_API_URL}/api/login`;
   const navigate = useNavigate();
   // usestate to store input data
   const [userdata, setUserdata] = useState({

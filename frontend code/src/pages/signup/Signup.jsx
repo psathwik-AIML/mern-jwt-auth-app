@@ -3,7 +3,7 @@ import "./Signup.css";
 import axios from "axios";
 import { useNavigate } from "react-router-dom";
 function Signup() {
-  const url = `${import.meta.VITE_API_URL}/api/signup`;
+  const url = `${import.meta.env.VITE_API_URL}/api/signup`;
   const navigate = useNavigate();
   // usestate to store input data
   const [userdata, setUserdata] = useState({

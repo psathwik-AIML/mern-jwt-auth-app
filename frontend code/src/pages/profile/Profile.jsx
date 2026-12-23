@@ -3,7 +3,7 @@ import "./Profile.css";
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-const url = `${import.meta.VITE_API_URL}/api/profile`;
+const url = `${import.meta.env.VITE_API_URL}/api/profile`;
 function profile() {
   // store data
   const [user, setUser] = useState(null);
