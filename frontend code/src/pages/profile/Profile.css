@@ -1,0 +1,12 @@
+.box {
+  border: 2px solid;
+  width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.box p {
+  color: #ffeb3b;
+}

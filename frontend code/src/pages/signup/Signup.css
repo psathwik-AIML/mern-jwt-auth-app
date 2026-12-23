@@ -1,0 +1,29 @@
+.signup-form {
+  border: 2px solid;
+  width: 400px;
+  margin: 40px auto;
+  padding: 30px;
+}
+.signup-form > h1 {
+  margin-bottom: 10px;
+}
+.signup-form form {
+  display: flex;
+  flex-direction: column;
+}
+.signup-form form input,
+#signup-button {
+  width: 90%;
+  padding: 10px;
+  font-size: 19px;
+  margin: 8px;
+  border: 0;
+  outline: 0;
+}
+#signup-button {
+  background-color: #8b67af1c;
+  cursor: pointer;
+}
+#signup-button:hover {
+  background-color: #8b67af3c;
+}
